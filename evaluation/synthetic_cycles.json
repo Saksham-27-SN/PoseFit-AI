@@ -1,0 +1,10 @@
+{
+  "description": "Synthetic, deterministic angle sequences for rule parity. No participant data.",
+  "intervalMs": 80,
+  "cases": [
+    {"exercise":"squat","expectedReps":1,"expectedPartials":0,"angles":[178,178,178,178,178,178,160,142,111,90,83,83,83,83,83,83,83,95,115,130,150,163,177,177,177,177,177,177,177,177,177]},
+    {"exercise":"curl","expectedReps":1,"expectedPartials":0,"angles":[178,178,178,178,178,178,160,142,111,80,34,34,34,34,34,34,34,85,115,130,150,163,177,177,177,177,177,177,177,177,177]},
+    {"exercise":"squat","expectedReps":0,"expectedPartials":1,"angles":[178,178,178,178,178,145,125,125,125,125,125,125,125,125,155,170,178,178,178,178,178]},
+    {"exercise":"curl","expectedReps":0,"expectedPartials":0,"angles":[178,178,178,178,178,149,115,80,50,35,35,null,35,70,110,145,170,178,178,178,178,178,178]}
+  ]
+}

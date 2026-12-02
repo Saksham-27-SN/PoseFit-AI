@@ -1,0 +1,5 @@
+{
+  "squat": {"extended": 162, "contracted": 106, "departure": 12, "rebound": 10, "minRange": 58, "minMs": 650, "maxMs": 12000, "posture": 55},
+  "curl": {"extended": 155, "contracted": 53, "departure": 15, "rebound": 12, "minRange": 94, "minMs": 600, "maxMs": 12000, "posture": 27},
+  "tracking": {"visibility": 0.65, "smoothing": 0.53, "gapMs": 350, "confirmMs": 90, "postureDwellMs": 220, "postureRelease": 5}
+}

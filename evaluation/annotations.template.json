@@ -1,0 +1,12 @@
+{
+  "clips": [],
+  "clip_fields": {
+    "video": "Path relative to this file",
+    "split": "development or evaluation",
+    "exercise": "squat or curl",
+    "arm": "left, right or both (curl only)",
+    "reps": "Integer reference total",
+    "events": [{"rule": "partial_rep | fast_movement | torso_lean | upper_arm_drift", "time_s": "Number"}],
+    "conditions": "Describe consented capture conditions without personal identifiers"
+  }
+}
